@@ -1,6 +1,6 @@
 # Grey Night Theme
 
-[![Build Status](https://www.travis-ci.org/home-assistant-community-themes/grey-night.svg?branch=master)](https://www.travis-ci.org/home-assistant-community-themes/grey-night)
+[![Lint](https://github.com/home-assistant-community-themes/grey-night/actions/workflows/lint.yml/badge.svg?branch=master)](https://github.com/home-assistant-community-themes/grey-night/actions/workflows/lint.yml)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/custom-components/hacs)
 
 > The Grey Night Theme by ksya
